@@ -1,4 +1,4 @@
-BookStack, a  Goodreads clone, is a social cataloging website that allows users to register books, create reviews and generate bookshelves.
+BookPile, a  Goodreads clone, is a social cataloging website that allows users to register books, create reviews and generate bookshelves.
 
 ### **1. Hosting on Heroku(?/10/2019)**
 ### **2. New account creation, login, and guest/demo login(?/10/2019)**
