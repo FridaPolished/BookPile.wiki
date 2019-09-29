@@ -1,11 +1,11 @@
 
 ***
 
-###### Database Schema
+# Database Schema
 
 ***
 
-#### `users`
+## `users`
 | column name      | data type   | details                    |
 | :--------------- |:-----------:| :--------------------------|
 | id               | integer     | not null, primary key      |
@@ -22,7 +22,7 @@
 ***
 
 
-#### `books`
+## `books`
 | column name      | data type    | details                    |
 | :--------------- |:-----------: | :--------------------------|
 | id               | integer      | not null, primary key      |
@@ -40,7 +40,7 @@
 ***
 
 
-#### `bookshelves`
+## `bookshelves`
 | column name      | data type   | details                    |
 | :--------------- |:-----------:| :--------------------------|
 | id               | integer     | not null, primary key      |
