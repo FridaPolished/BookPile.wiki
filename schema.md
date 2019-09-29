@@ -5,7 +5,7 @@ Database Schema
 
 ***
 
-## users
+### `users`
 | column name      | data type   | details                    |
 | :--------------- |:-----------:| :--------------------------|
 | id               | integer     | not null, primary key      |
@@ -22,7 +22,7 @@ Database Schema
 ***
 
 
-## books
+### `books`
 | column name      | data type    | details                    |
 | :--------------- |:-----------: | :--------------------------|
 | id               | integer      | not null, primary key      |
@@ -40,7 +40,7 @@ Database Schema
 ***
 
 
-## bookshelves
+### `bookshelves`
 | column name      | data type   | details                    |
 | :--------------- |:-----------:| :--------------------------|
 | id               | integer     | not null, primary key      |
