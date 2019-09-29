@@ -15,7 +15,9 @@ Database Schema
 | session_token    | string      | not null, indexed, unique  |
 |created_at        | datetime    | not null                   |
 | updated_at       | datetime    | not null                   |
-
+* index on `username`, `unique: true`
+* index on `email`, `unique: true`
+* index on `session_token`, `unique: true`
 
 ***
 
@@ -31,6 +33,9 @@ Database Schema
 | created_at       | datetime     | not null                   |
 | updated_at       | datetime     | not null                   |
 
+* `review_id` references ?
+* index on `title`
+* index on `author`
 
 ***
 
@@ -40,6 +45,9 @@ Database Schema
 | :--------------- |:-----------:| :--------------------------|
 | id               | integer     | not null, primary key      |
 | name             | string      | not null, indexed          |
-| user_id          | integer     | foreign key                |
+| user_id          | integer     | foreign key, indexed       |
 |created_at        | datetime    | not null                   |
 | updated_at       | datetime    | not null                   |
+
+* `user_id` references `users`
+* index on `name`
