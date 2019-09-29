@@ -29,11 +29,11 @@ Database Schema
 | title            | string       | not null, indexed          |
 | author           | string       | not null, indexed          |
 | description      | text         | not null                   |
-| review_id        | integer      | foreign_key                |
+| user_id          | integer      | foreign_key                |
 | created_at       | datetime     | not null                   |
 | updated_at       | datetime     | not null                   |
 
-* `review_id` references ?
+* `user_id` references `users`
 * index on `title`
 * index on `author`
 
