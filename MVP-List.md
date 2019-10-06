@@ -1,11 +1,11 @@
 BookPile, a  Goodreads clone, is a social cataloging website that allows users to register books, create reviews and generate bookshelves.
 
-### **1. Hosting on Heroku(7/10/2019)**
-### **2. New account creation, login, and guest/demo login(7/10/2019)**
+### **1. Hosting on Heroku(07/10/2019)**
+### **2. New account creation, login, and guest/demo login(07/10/2019)**
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can’t use certain features without logging in (creating books)
-### **3. Books (9/10/2019)**
+### **3. Books (09/10/2019)**
 * Logged in users can create new books
 * Logged in users can edit existing books
 * Logged in users can delete existing books
