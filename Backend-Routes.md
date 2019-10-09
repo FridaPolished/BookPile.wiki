@@ -17,20 +17,26 @@ Backend Routes
 - `DELETE  /api/session` -log out
 
 ### `books`
-- `GET /api/book/:id` -returns information about book
-- `POST /api/book` -adds new book to the database
-- `PATCH /api/book/:id` -updates data from the book 
+- `GET /api/books/:id` -returns information about book
+- `POST /api/books` -adds new book to the database
+- `PATCH /api/books/:id` -updates data from the book 
 
 ### `bookshelves`
-- `GET /api/review/list/:user_id`  -returns information about bookshelves
-- `POST api/shelf` -creates a new bookshelf
-- `PATCH /api/shelf/:id` -allows editing the bookshelves (tags only)
-- `DELETE /api/shelf` -deletes all bookshelves
-- `DELETE /api/shelf/:id` -deletes a single bookshelf
+- `GET /api/users/:user_id/shelves - returns information about a single user bookshelves
+- `POST api/shelves` -creates a new bookshelf
+- `PATCH /api/shelves/:id` -allows editing the bookshelves (tags only)
+- `DELETE /api/shelves` -deletes all bookshelves
+- `DELETE /api/shelves/:id` -deletes a single bookshelf
 
-### 
+### `reviews`
+- `GET /api/reviews/:book_id/`  -returns all reviews for a single book
+- `POST /api/reviews/:book_id/` -creates a new review on a book
+- `PATCH /api/reviews/:book_id/:id` -edits a review on a book
+- `DELETE /api/reviews/:book_id/:id` -deletes a review on a book
 
-
+### `readstatus`
+- `POST /api/readstatus/:book_id/` -adds a book reading status
+- `PATCH /api/readstatus/:book_id/` -updates a book reading status
 
 
 
