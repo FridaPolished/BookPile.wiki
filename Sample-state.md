@@ -89,6 +89,7 @@
                 userId: 1,
                 bookId: 3,
                 body: "A poetry book worth reading if you like counterculture from the 60's."
+                rating: 5,
             },
            2: { 
                 id: 2,
@@ -96,6 +97,7 @@
                 bookId: 2,
                 body: "I enjoyed reading this book, it has a very interesting insight on the way we tend to think 
                       about spirituality, meditation and zen."
+                rating: 5,
             },
             3: { 
                 id: 3,
@@ -103,6 +105,7 @@
                 bookId: 1,
                 body: "I was surprised about the way Kandel expresses her desire from a female perspective and its 
                        enjoyment in a simple but strong language."
+                rating: 5,
             }
        }
     }
