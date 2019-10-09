@@ -58,9 +58,10 @@
 | column name      | data type      | details                              |
 | :--------------- |:--------------:| :------------------------------------|
 | id               | integer        | not null, primary key                |
-| user_id          |integer         | not null, foreign key                |
+| user_id          | integer        | not null, foreign key                |
 | book_id          | integer        | not null, foreign key, indexed       |
 | body             | varchar(15000) | not null                             |
+| rating           | integer        |                                      |
 * `user_id` references `users`
 * `book_id` references `books`
 * index on `book_id`
