@@ -27,8 +27,8 @@
 | id               | integer      | not null, primary key      |
 | title            | string       | not null, indexed          |
 | author           | string       | not null, indexed          |
-| year             | string       | not null                   |
-| description      | text         | not null                   |
+| year             | string       |                            |
+| description      | text         |                            |
 | image_url        | string       |                            |
 | user_id          | integer      | foreign_key, not null      |
 | bookshelf_id     | integer      | foreign_key                |
