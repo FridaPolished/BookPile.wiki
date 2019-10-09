@@ -29,6 +29,7 @@
 | author           | string       | not null, indexed          |
 | year             | string       | not null                   |
 | description      | text         | not null                   |
+| image_url        | string       |                            |
 | user_id          | integer      | foreign_key, not null      |
 | bookshelf_id     | integer      | foreign_key                |
 | created_at       | datetime     | not null                   |
