@@ -48,17 +48,17 @@
             11: { 
                 id: 11,
                 username: GregoryCorso,
-                bookshelvesIds: [ 1, 5, 9]
+                bookshelfIds: [ 1, 5, 9]
             },
             22: {
                 id: 22,
                 username: DianeDiPrima,
-                bookshelvesIds: [5, 8]
+                bookshelfIds: [5, 8]
              },
             33: {
                 id: 33,
                 username: GarySnyder,
-                bookshelvesIds: [2, 3, 4]
+                bookshelfIds: [2, 3, 4]
              }
         },
 
