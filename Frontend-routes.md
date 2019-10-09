@@ -21,20 +21,23 @@ The following routes are defined in `App`, these will render between `NavBar` an
 * `/`
    * Session forms (both are displayed in the same page)
 
-* `/book/show/:bookId`
+* `/books/:bookId`
    * Book
-* `/book/edit/:bookId`
+      *ReviewsIndex
+      *ReviewsForm
+
+* `/books/:bookId/edit` (optional, not a main feature in the original site)
    * BookForm
-* `/book/new` 
+* `/books/new` (optional, not a main feature in the original site)
     * BookForm
 
-* `/books/review/list/:user_id`
+* `/users/:userId/shelves`
    * BookshelfIndex
-* `/books/shelf/edit`
+* `/shelves/new`
    * BookshelfForm
-* `/books/shelf/new`
+* `/shelves/:shelfId/edit`
    * BookshelfForm
-* `/books/review/list/:book_id`
+* `/shelves/:shelfId/:bookId`
    * BookshelfItem
 
 
