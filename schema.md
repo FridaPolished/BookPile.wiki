@@ -79,7 +79,7 @@
 * `book_id` references `books`
 * index on `book_id`
 
-## `piles`
+## `shelves`
 | column name      | data type      | details                         |
 | :--------------- |:--------------:| :-------------------------------|
 | id               | integer        | not null, primary key           |
